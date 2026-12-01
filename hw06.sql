@@ -1,6 +1,6 @@
-﻿SET search_path TO hw06;
+SET search_path TO hw06;
 
--- 1. Исходные данные: ; разделяет товары, | — поля.
+-- 1. Исходные данные: ; разделяет товары, | - поля.
 SELECT delivery_id, supplier_name, items
 FROM raw_deliveries
 ORDER BY delivery_id;
@@ -30,7 +30,7 @@ FROM delivery_lines_1nf
 WHERE product_id = 201
 ORDER BY delivery_id, product_id;
 
--- 5. Строка — товар в поступлении; каждое поле содержит одно значение.
+-- 5. Строка - товар в поступлении; каждое поле содержит одно значение.
 -- Ключ (delivery_id, product_id): много товаров в поступлении и поступлений у товара.
 -- string_to_table делает строки, split_part берёт поля, :: задаёт тип, trim убирает пробелы.
 -- Проектный пример: список items заменить строками товаров с delivery_id, количеством и ценой.
