@@ -7,11 +7,15 @@ ORDER BY delivery_id;
 
 -- 2. Перенос в 1НФ
 INSERT INTO delivery_lines_1nf (
-    delivery_id, supplier_name, product_id, product_title, quantity, unit_price
+    delivery_id, delivery_date, supplier_id, supplier_name, supplier_phone,
+    product_id, product_title, quantity, unit_price
 )
 SELECT
     r.delivery_id,
+    r.delivery_date,
+    r.supplier_id,
     r.supplier_name,
+    r.supplier_phone,
     trim(split_part(p.item, '|', 1))::integer,
     trim(split_part(p.item, '|', 2)),
     trim(split_part(p.item, '|', 3))::integer,
