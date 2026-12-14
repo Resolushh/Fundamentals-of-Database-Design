@@ -2,7 +2,7 @@
 
 [Задание](task/assignment.pdf) | [Исходные таблицы и решение](solution/answer.sql)
 
-Скрипт проверен в отдельной пустой базе PostgreSQL 18. В pgAdmin нужно открыть Query Tool в пустой учебной базе и выполнить весь `answer.sql` один раз.
+Скрипт выполнен в pgAdmin 4 в отдельной пустой базе PostgreSQL 18. В pgAdmin нужно открыть Query Tool в пустой учебной базе и выполнить весь `answer.sql` один раз.
 
 ## 1. Миграция
 
@@ -18,10 +18,23 @@
 
 ### Результаты RETURNING
 
-![Результаты RETURNING из PostgreSQL](solution/screenshots/returning.png)
+| Задание | Что вернул запрос |
+| --- | --- |
+| 2.1 | N101, Шуруповёрт, 3, Склад. N102, Рулетка, 6, Склад |
+| 2.2 | I901, 180,00 ₽, 9. I902, 250,00 ₽, 4 |
+| 2.3 | A101, 2 640,00 ₽. C303, 3 410,55 ₽. N101, 3 520,00 ₽ |
+| 2.4 | E505, Диск |
+| 2.5 | N103, 5 |
+| 2.6 | A101, 2 640,00 ₽, 9. N104, 850,00 ₽, 2 |
+
+![Новые товары в pgAdmin](solution/screenshots/pgadmin-insert.jpg)
+
+![Результат UPSERT в pgAdmin](solution/screenshots/pgadmin-upsert.jpg)
 
 ## Итог
 
 В каталоге 11 товаров. Общий остаток 60 единиц, стоимость остатков 54 101,10 ₽. В `incoming` 0 строк, в справочнике 3 категории.
 
-![Итоговые выборки PostgreSQL](solution/screenshots/catalog.png)
+![Контрольные значения в pgAdmin](solution/screenshots/pgadmin-totals.jpg)
+
+![Итоговый каталог в pgAdmin](solution/screenshots/pgadmin-catalog.jpg)
