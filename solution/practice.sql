@@ -97,8 +97,7 @@ WHERE order_id = 1001
 RETURNING order_id, status;
 ROLLBACK;
 
--- 3.2. Запустить блоки по одному до 3.3.
--- После ошибки 42501 выполнить ROLLBACK отдельно.
+-- 3.2. Проверка запрета UPDATE
 -- BEGIN;
 -- SET LOCAL ROLE p18_analyst;
 -- UPDATE p18_practice.orders SET status = status WHERE order_id = 1001;
