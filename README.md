@@ -2,9 +2,9 @@
 
 # Первые шаги в PostgreSQL
 
-Отчёт о первых шагах в PostgreSQL и pgAdmin 4; условие приведено в самом отчёте.
+Отчёт о первых шагах в PostgreSQL и pgAdmin 4; условие восстановлено из архива преподавателя.
 
-[Сданная работа](solution/report.pdf)
+[Задание](task/assignment.pdf)　·　[Сданная работа](solution/report.pdf)
 
 ## Просмотр
 
