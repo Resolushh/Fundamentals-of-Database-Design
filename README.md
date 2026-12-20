@@ -1,4 +1,10 @@
-# Задание 08. Соединения таблиц в PostgreSQL
+[← Все занятия](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/main#занятия)　 /　 ДЗ 8
+
+# Соединения таблиц в PostgreSQL
+
+Запросы с JOIN, агрегатами и подсчётом строк.
+
+[Задание](task/PostgreSQL_JOIN90_Windows_x64.zip)　·　[Решение](solution/PostgreSQL_JOIN_Зотов_Владислав.zip)
 
 Ветка `lesson_08`. Работу выполнил Зотов Владислав.
 
@@ -24,3 +30,7 @@
 Все 11 заданий с автопроверкой пройдены, получено 37 из 37 автобаллов. Письменные ответы сохранены; за них преподаватель может выставить ещё до 4 баллов.
 
 Для сдачи используется архив из папки `solution`.
+
+---
+
+[← Первая нормальная форма](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_06)　·　[ALTER TABLE и CRUD →](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_12_13)
