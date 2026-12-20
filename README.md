@@ -1,8 +1,17 @@
-# Основы проектирования баз данных
+[← Все занятия](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/main#занятия)　 /　 Дополнительная работа
 
-Задания по PostgreSQL и pgAdmin 4.
+# Patch Notes 2027.0
 
-- `lesson_06` - первая нормальная форма.
+Новогоднее задание: шуточный список изменений к обновлению 2027.0, отправленный по двум карточкам.
 
-Переключение: `git switch lesson_06`.
-В ветке есть решение, стартовый SQL, условие и README.
+[Задание](task/assignment.pdf)　·　[Сданная работа](solution/report.png)
+
+## Просмотр
+
+Откройте приложенный отчёт.
+
+![Сданный результат](solution/report.png)
+
+---
+
+[← Нормализация и SQL Academy №109](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_sql_109)
