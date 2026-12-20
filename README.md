@@ -1,8 +1,19 @@
-# Основы проектирования баз данных
+[← Все занятия](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/main#занятия)　 /　 ДЗ
 
-Задания по PostgreSQL и pgAdmin 4.
+# Нормализация и SQL Academy №109
 
-- `lesson_06` - первая нормальная форма.
+Скриншот выполнения задания SQL Academy №109, отправленный по двум карточкам.
 
-Переключение: `git switch lesson_06`.
-В ветке есть решение, стартовый SQL, условие и README.
+[Задание](task/assignment.pdf)　·　[Сданная работа](solution/report.jpg)
+
+## Просмотр
+
+Откройте приложенный отчёт.
+
+![Сданный результат](solution/report.jpg)
+
+[Дополнительный материал](solution/answer.sql)
+
+---
+
+[← Этап 2. Концептуальное проектирование](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_design_stage_2)　·　[Patch Notes 2027.0 →](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/homework_new_year)
