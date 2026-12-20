@@ -4,7 +4,7 @@
 
 Новогоднее задание: шуточный список изменений к обновлению 2027.0, отправленный по двум карточкам.
 
-[Задание](task/assignment.pdf)　·　[Сданная работа](solution/report.png)
+[Задание](task/assignment.pdf)　·　[Сданная работа](solution/report.png)　·　[Исходный PDF](solution/patch-notes.pdf)
 
 ## Просмотр
 
