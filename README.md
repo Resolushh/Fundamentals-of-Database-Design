@@ -1,4 +1,10 @@
-# Домашняя работа № 12–13
+[← Все занятия](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/main#занятия)　 /　 ДЗ 12–13
+
+# ALTER TABLE и CRUD
+
+Безопасное изменение структуры складского каталога и обработка данных.
+
+[Задание](task/assignment.pdf)　·　[Решение](solution/answer.sql)
 
 [Задание](task/assignment.pdf) | [Исходные таблицы и решение](solution/answer.sql)
 
@@ -38,3 +44,7 @@
 ![Контрольные значения в pgAdmin](solution/screenshots/pgadmin-totals.jpg)
 
 ![Итоговый каталог в pgAdmin](solution/screenshots/pgadmin-catalog.jpg)
+
+---
+
+[← Соединения таблиц в PostgreSQL](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_08)　·　[Поиск и анализ ошибок в данных →](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/practice_data_quality)
