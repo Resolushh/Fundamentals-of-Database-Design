@@ -1,4 +1,15 @@
-# Практическая работа № 3
+[← Все занятия](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/main#занятия)　 /　 Практика 3
+
+# Комплексная практика: DQL, агрегаты и DCL
+
+Выборки, агрегация и управление правами доступа.
+
+[Задание](task/assignment.pdf)　·　[Исходный SQL](task/source.sql)　·　[Решение](solution/practice.sql)　·　[Отчёт](solution/evidence.md)
+
+## Запуск
+
+В пустой базе PostgreSQL 18 под администратором выполните `task/source.sql`, затем `solution/practice.sql`. Проверки отказа в UPDATE выполняйте отдельными транзакциями по комментариям скрипта.
+
 
 [Задание](task/assignment.pdf) | [Исходный SQL](task/source.sql) | [Решение](solution/practice.sql)
 
@@ -92,3 +103,7 @@
 | Менеджер / orders до отзыва | да | да | да | нет |
 | Менеджер / products | да | нет | нет | нет |
 | Менеджер / orders после отзыва | да | да | нет | нет |
+
+---
+
+[← Взаимосвязи в моделях](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/practice_2)　·　[Первая нормальная форма →](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_06)
