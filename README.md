@@ -1,8 +1,27 @@
-# Основы проектирования баз данных
+[← Все занятия](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/main#занятия)　 /　 Практика
 
-Задания по PostgreSQL и pgAdmin 4.
+# Поиск и анализ ошибок в данных
 
-- `lesson_06` - первая нормальная форма.
+Анализ качества данных и классификация ошибок.
 
-Переключение: `git switch lesson_06`.
-В ветке есть решение, стартовый SQL, условие и README.
+[Задание](task/assignment.pdf)　·　[Сданная работа](solution/report.pdf)
+
+## Просмотр
+
+Откройте приложенный отчёт.
+
+## Отчёт
+
+![Страница 1 отчёта](solution/pages/01.png)
+
+![Страница 2 отчёта](solution/pages/02.png)
+
+![Страница 3 отчёта](solution/pages/03.png)
+
+![Страница 4 отчёта](solution/pages/04.png)
+
+![Страница 5 отчёта](solution/pages/05.png)
+
+---
+
+[← ALTER TABLE и CRUD](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_12_13)　·　[Первые шаги в PostgreSQL →](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/practice_postgresql)
