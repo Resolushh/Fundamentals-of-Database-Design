@@ -1,8 +1,23 @@
-# Основы проектирования баз данных
+[← Все занятия](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/main#занятия)　 /　 Практика 1
 
-Задания по PostgreSQL и pgAdmin 4.
+# Основы баз данных
 
-- `lesson_06` - первая нормальная форма.
+Письменный отчёт по основным понятиям базы данных.
 
-Переключение: `git switch lesson_06`.
-В ветке есть решение, стартовый SQL, условие и README.
+[Задание](task/assignment.pdf)　·　[Сданная работа](solution/report.pdf)
+
+## Просмотр
+
+Откройте приложенный отчёт.
+
+## Отчёт
+
+![Страница 1 отчёта](solution/pages/01.png)
+
+![Страница 2 отчёта](solution/pages/02.png)
+
+![Страница 3 отчёта](solution/pages/03.png)
+
+---
+
+[Взаимосвязи в моделях →](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/practice_2)
