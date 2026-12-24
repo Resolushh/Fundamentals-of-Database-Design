@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/main#занятия)　 /　 Итоговый проект
+[Все занятия](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/main#занятия)　 /　 Итоговый проект
 
 # HR-система предприятия
 
@@ -40,4 +40,4 @@
 
 ---
 
-[← Этап 2. Концептуальное проектирование](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_design_stage_2)
+[Этап 2. Концептуальное проектирование](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_design_stage_2)
