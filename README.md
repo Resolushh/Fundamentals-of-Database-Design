@@ -38,6 +38,7 @@
 - [Первые шаги в PostgreSQL](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/practice_postgresql)
 - [Этап 1. Сбор и анализ требований](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_design_stage_1)
 - [Этап 2. Концептуальное проектирование](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_design_stage_2)
+- [Итоговый проект. HR-система предприятия](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/project)
 - [Нормализация и SQL Academy №109](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_sql_109)
 - [Patch Notes 2027.0](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/homework_new_year)
 
