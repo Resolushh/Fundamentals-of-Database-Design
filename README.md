@@ -1,53 +1,43 @@
-![Основы проектирования баз данных](assets/cover.svg)
+[← Все занятия](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/main#занятия)　 /　 Итоговый проект
 
-[О курсе](#о-курсе)　·　[Структура репозитория](#структура-репозитория)　·　[Занятия](#занятия)　·　[Дополнительные работы](#дополнительные-работы)　·　[Скачивание](#скачивание)
+# HR-система предприятия
 
-Учебный репозиторий по основам проектирования баз данных. Здесь собраны домашние задания, практические работы и материалы по моделированию данных и работе с SQL.
+Учебный проект по дисциплине «Основы проектирования баз данных». База данных для учёта сотрудников, отделов, должностей, отпусков, больничных и собеседований.
 
-<table>
-  <tr><td>Студент</td><td>Зотов Владислав Сергеевич</td></tr>
-  <tr><td>Группа</td><td>РПО 9/25/3</td></tr>
-  <tr><td>Дисциплина</td><td>Основы проектирования баз данных</td></tr>
-  <tr><td>Курс и учебный год</td><td>2 курс · 2026–2027</td></tr>
-</table>
+- **Студент:** Зотов Владислав Сергеевич
+- **Группа:** РПО 9/25/3
 
-## О курсе
+## Материалы
 
-Курс посвящён проектированию реляционных баз данных и работе с ними. В ходе занятий изучаются модели данных и связи между таблицами, нормализация, создание и изменение структуры базы данных, выборка и обработка данных с помощью SQL. На практических работах используются PostgreSQL, запросы с соединениями и агрегатными функциями, а также методы проверки качества данных.
+| Файл | Содержание |
+| :--- | :--- |
+| [schema.sql](solution/schema.sql) | Создание 10 таблиц, ключей, ограничений и ролей |
+| [data.sql](solution/data.sql) | Заполнение тестовыми данными |
+| [queries.sql](solution/queries.sql) | 21 запрос для проверки базы |
+| [Этапы 1–2.pdf](solution/Этапы_1_2.pdf) | Исходный отчёт по проектированию |
 
-## Структура репозитория
+## Запуск
 
-- **Практические работы (`practice_*`).** Задания, SQL-запросы и отчёты по работе с базами данных.
-- **Занятия (`lesson_*`).** Домашние задания, решения и материалы по проектированию баз данных.
-- **Дополнительные работы.** Отдельные задания и этапы учебных проектов, доступные по ссылкам в каталоге.
+В pgAdmin 4 создайте пустую базу PostgreSQL. Первый запуск выполните под пользователем с правом создавать роли. Роли проекта должны отсутствовать на сервере.
 
-## Занятия
+Откройте Query Tool и выполните файлы по порядку.
 
-| № | Тема | Материалы |
-| :-: | :--- | :--- |
-| **1** | [Основы баз данных](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/practice_1) | [Практика](https://github.com/Resolushh/Fundamentals-of-Database-Design/blob/practice_1/solution/report.pdf) |
-| **2** | [Взаимосвязи в моделях](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/practice_2) | [Практика](https://github.com/Resolushh/Fundamentals-of-Database-Design/blob/practice_2/solution/report.pdf) |
-| **3** | [Комплексная практика: DQL, агрегаты и DCL](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/practice_3) | [Практика](https://github.com/Resolushh/Fundamentals-of-Database-Design/blob/practice_3/solution/practice.sql) |
-| **6** | [Первая нормальная форма](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_06) | [ДЗ](https://github.com/Resolushh/Fundamentals-of-Database-Design/blob/lesson_06/hw06.sql) |
-| **8** | [Соединения таблиц в PostgreSQL](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_08) | [ДЗ](https://github.com/Resolushh/Fundamentals-of-Database-Design/blob/lesson_08/solution/PostgreSQL_JOIN_Зотов_Владислав.zip) |
-| **12–13** | [ALTER TABLE и CRUD](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_12_13) | [ДЗ](https://github.com/Resolushh/Fundamentals-of-Database-Design/blob/lesson_12_13/solution/answer.sql) |
+1. `solution/schema.sql`
+2. `solution/data.sql`
+3. `solution/queries.sql`
 
-## Дополнительные работы
+Для демонстрации выделите нужный запрос и нажмите F5.
 
-- [Поиск и анализ ошибок в данных](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/practice_data_quality)
-- [Первые шаги в PostgreSQL](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/practice_postgresql)
-- [Этап 1. Сбор и анализ требований](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_design_stage_1)
-- [Этап 2. Концептуальное проектирование](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_design_stage_2)
-- [Итоговый проект. HR-система предприятия](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/project)
-- [Нормализация и SQL Academy №109](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_sql_109)
-- [Patch Notes 2027.0](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/homework_new_year)
+## Результаты проверки
 
-## Скачивание
+- Созданы 10 таблиц и 3 роли PostgreSQL.
+- Добавлены тестовые данные, включая 8 сотрудников и 6 отделов.
+- Все 21 запрос выполнились в PostgreSQL 18.
+- Проверены ограничения, права доступа и восстановление резервной копии.
+- Чтение больничных разрешено роли HR. Читатель и администратор доступа к ним не имеют.
 
-```bash
-git clone https://github.com/Resolushh/Fundamentals-of-Database-Design.git
-cd Fundamentals-of-Database-Design
-git switch lesson_06
-```
+Запросы №10–16 помогают выявлять нарушения в данных. Пересечения отпусков и циклы из двух звеньев проверяются отдельными выборками.
 
-Для скачивания отдельной работы откройте нужную ветку и выберите **Code → Download ZIP**. Инструкция запуска и материалы находятся в README каждой работы.
+---
+
+[← Этап 2. Концептуальное проектирование](https://github.com/Resolushh/Fundamentals-of-Database-Design/tree/lesson_design_stage_2)
